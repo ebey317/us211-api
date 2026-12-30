@@ -161,4 +161,4 @@ curl "http://127.0.0.1:8000/ask?state=IN&category=food"
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Copyright © 2026 Master AI (Elijah Wilkins). All rights reserved. See [LICENSE](LICENSE).
